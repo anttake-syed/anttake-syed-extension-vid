@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /whiteboard/
+Disallow: /capture/
+Disallow: /settings
+Disallow: /subscription
+
+Sitemap: https://antcapture.anttake.com/sitemap.xml
+Sitemap: https://anttake.com/sitemap.xml
